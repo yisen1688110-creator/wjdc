@@ -1,0 +1,20 @@
+[
+  {
+    "username": "admin",
+    "password": "$2b$10$H1kIuSqjjyWYIkDc4ypczOi7Fdrzk1OVlqqmdSASSO2M3j6YDE.MC",
+    "role": "admin",
+    "isActive": true,
+    "id": "1763553777746",
+    "createdAt": "2025-11-19T12:02:57.746Z",
+    "updatedAt": "2025-11-19T12:41:42.712Z"
+  },
+  {
+    "username": "admin2",
+    "password": "$2b$10$bPoOKS3202ysIE2GbfIMIeq8Xxa0phbYTd3OpnZkJGhttOqglNrXi",
+    "role": "admin",
+    "isActive": true,
+    "id": "1763555849834",
+    "createdAt": "2025-11-19T12:37:29.834Z",
+    "updatedAt": "2025-11-19T12:54:08.727Z"
+  }
+]

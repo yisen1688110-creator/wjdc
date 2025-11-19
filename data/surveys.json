@@ -1,0 +1,58 @@
+[
+  {
+    "age": "C. 36–45 años",
+    "incomeSource": [
+      "C. Ingresos por inversiones"
+    ],
+    "investmentExperience": "C. Experiencia en inversiones continuas",
+    "investmentTypes": [
+      "B. Bonos, fondos de bonos"
+    ],
+    "investmentBudget": "C. $200,000 - $500,000 MXN",
+    "riskTolerance": "B. Puedo tolerar hasta 10% de pérdida",
+    "liquidityRequirement": "",
+    "returnExpectation": "B. Rendimiento y riesgo moderados, crecimiento constante",
+    "marketReaction": "B. Me pondré nervioso, pero generalmente elegiré esperar y ver por un tiempo",
+    "participationGoals": [
+      "C. Apreciación de activos a medio y largo plazo"
+    ],
+    "cooperationMethod": "B. Espero recibir informes concisos regularmente, entender la dirección general y resultados",
+    "informationPreference": [
+      "D. Invitaciones a comunicación uno-a-uno/reuniones en línea"
+    ],
+    "additionalInfo": "",
+    "requiredFields": {
+      "whatsapp": "+5213800138000",
+      "name": "yisen",
+      "brokerId": "3666"
+    },
+    "id": "1763563107131",
+    "createdAt": "2025-11-19T14:38:27.131Z"
+  },
+  {
+    "age": "",
+    "incomeSource": [],
+    "investmentExperience": "B. Some minor attempts (small amounts, non-continuous)",
+    "investmentTypes": [
+      "D. Forex, CFDs (Contracts for Difference)"
+    ],
+    "investmentBudget": "D. 400,000 – 1,000,000 MXN",
+    "riskTolerance": "A. Cannot accept any losses, hope principal remains basically unchanged",
+    "liquidityRequirement": "A. Need access anytime, preferably quick redemption",
+    "returnExpectation": "A. Slightly higher than fixed deposit returns, focus on safety",
+    "marketReaction": "",
+    "participationGoals": [
+      "A. Asset preservation, hedge against inflation"
+    ],
+    "cooperationMethod": "D. Hope to participate deeply, communicate strategy and market views regularly",
+    "informationPreference": [],
+    "additionalInfo": "",
+    "requiredFields": {
+      "whatsapp": "+5213800013800",
+      "name": "muchuan",
+      "brokerId": "3666"
+    },
+    "id": "1763567556511",
+    "createdAt": "2025-11-19T15:52:36.511Z"
+  }
+]
